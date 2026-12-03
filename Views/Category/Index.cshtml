@@ -1,0 +1,38 @@
+@model IEnumerable<Category>
+<a asp-controller="Category"
+   asp-action="Create"
+   class="btn btn-primary">Add Category
+   </a>
+   <table class="table table-bordered table-striped">
+      <thead>
+         <tr>
+            <th>C_Id</th>
+            <th>C_Name</th>
+            <th>description</th>
+            <th>Action</th>
+         </tr>
+      </thead>
+      <tbody>
+         @foreach(var item in Model)
+         {
+         <tr>
+            <td>@item.C_Id</td>
+            <td>@item.C_Name</td>
+            <td>@item.description</td>
+            <td>
+               <a asp-action="Edit"
+               asp asp-route-id="@item.C_Id"
+               class="btn btn-warning btnsm"
+               title="Edit"><i class="fa-solid fa-pen-to-aquare"></i>
+               </a>
+               <a asp-action="Delete"
+               asp asp-route-id="@item.C_Id"
+               class="btn btn-danger btnsm"
+               title="Edit"><i class="fa-solid fa-pen-to-aquare"></i>
+               </a>
+            </td>
+         
+         </tr>
+      }
+      </tbody>
+   </table>

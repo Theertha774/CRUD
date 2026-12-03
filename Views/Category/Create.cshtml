@@ -1,0 +1,15 @@
+
+@model Category
+<h2>Create Category</h2>
+<form asp-action="Create" asp-controller="Category" method="post">
+    <div class="mb-3">
+        <label >CName</label>
+        <input asp-for="C_Name" class="form-control">
+    </div>
+    <div class=mb-3>
+        <label > description</label>
+        <textarea asp-for="description" 
+        class="form-control"></textarea> 
+    </div>
+    <button type="submit" class="btn btn-sucess">save</button>
+</form>
